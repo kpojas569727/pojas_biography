@@ -1,0 +1,40 @@
+
+h1 {
+        color:rgb(134, 119, 119);
+        font-family: fantasy;
+        background-color:beige;
+    }
+
+h2{
+    color:rgb(134, 119, 119);
+    padding-bottom:5px;
+    background-color: beige;
+    font-family: fantasy;
+    
+}
+
+p{
+    line-height:1.6;
+    text-align:justify;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+ul,ol{
+    line-height:1.6;
+    font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+a{
+    color: blue;
+    text-decoration:none;
+}
+h2:hover {
+    text-decoration:underline;
+    background-color: bisque;
+    transform: scale(1.05)
+
+}
+body{
+    margin-left: 100px;
+    margin-right: 100px;
+}
